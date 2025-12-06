@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Types of inputs</h1>
+    <form enctype="multipart/form-data">
+        <div>
+            <label for="">text</label>
+            <input type="text" name="" id="" minlength="4" maxlength="8" required>
+        </div>
+        <div>
+            <label for="for">numbers</label>
+            <input type="number" name="" id="">
+        </div>
+        <div>
+            <label for="for">Email</label>
+            <input type="email" name="" id="">
+        </div>
+
+        <div>
+            <label for="for">Tel</label>
+            <input type="tel" name="" id="">
+        </div>
+
+        <div>
+            <label for="for">Date</label>
+            <input type="date" name="" id="">
+        </div>
+        <div>
+            <label for="for">DateTime(Manual Entry)</label>
+            <input type="datetime" name="" id="">
+        </div>
+        <div>
+            <label for="for">DateTime-Local</label>
+            <input type="datetime-local" name="" id="">
+        </div>
+        <div>
+            <label for="for">Time</label>
+            <input type="time" name="" id="">
+        </div>
+        <div>
+            <label for="for">Week</label>
+            <input type="week" name="" id="">
+        </div>
+        <div>
+            <label for="for">Month</label>
+            <input type="month" name="" id="">
+        </div>
+        <div>
+            <label for="for">Passsword</label>
+            <input type="password" name="" id="">
+        </div>
+        <div>
+            <label for="for">URL</label>
+            <input type="url" name="" id="">
+        </div>
+        <div>
+            <label for="for">Search</label>
+            <input type="search" name="" id="">
+        </div>
+        <div>
+            <label for="for">File</label>
+            <input type="file" name="" id="" multiple>
+        </div>
+        <div>
+            <input type="submit" value="send">
+        </div>
+        <div>
+            <label for="for">Range</label>
+            <input type="range" name="" id="price" min="0" max="100" value="10" step="0.5" style="width:100%;" onchange="readVal()">
+        </div>
+        <strong id="out"></strong>
+    </form>
+
+    <script>
+        var pr=document.getElementById("price")
+        var out=document.getElementById("out")
+        function readVal(){
+            out.innerHTML ="&#8377;"+pr.value;
+        }
+
+        readVal()
+    </script>
+</body>
+</html>

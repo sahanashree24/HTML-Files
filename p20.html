@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Progress Tags</h1>
+
+    <progress id="pr" style="width:100%;" min="0" max="100" vaalue="20"></progress>
+    <h1 id="out"></h1>
+    <!-- 
+        progress tag is used to display the download progress,upload progress,transfer progress
+    -->
+    <script>
+        let pr=document.getElementById("pr")
+        let out=document.getElementById("out")
+
+        let num=0
+        function updateProgress(){
+            setInterval(function(){
+                num++;
+                pr.value=num;
+                out.innerHTML=num + "%";
+
+            },1000)
+        }
+        
+
+        updateProgress()
+    </script>
+
+</body>
+</html>

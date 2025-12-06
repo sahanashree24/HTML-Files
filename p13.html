@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form Tags</h1>
+
+    <!-- 
+    form -form element
+    opoptional tags->  field set,legend
+    input
+    label
+    select
+    text area
+    button:sumbit
+     -->
+
+     <form action="path" method="" enctype="" autocomplete="" id="" name=""></form>
+
+     <fieldset>
+        <legend>Login Form</legend>
+
+        <label for="user">username</label>
+        <input type="text" name="user" id="user" placeholder="Enter username here" value="admin@gmail.com" readonly required>
+
+        <label for="pass">Password</label>
+        <input type="password" name="pass" id="pass" placeholder="length min 6 characters" required>
+
+
+        <input type="submit" value="Login" disabled>
+        <input type="reset">
+
+     </fieldset>
+
+     <!-- 
+        form attributes 
+        action-> url adress of the server
+        method-> get=display the input values in browser adress bar
+        post->hides the input values
+        enctype-> urlencoded encryption type is default multipart- form data-choose if input file is in the form 
+        autocomplete->on -autofill data is enabled
+                     off- disables the auto fill data
+     -->
+</body>
+</html>
